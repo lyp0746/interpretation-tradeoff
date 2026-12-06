@@ -552,14 +552,14 @@
     "2.2": "ch02.html",
     "2.3": "ch02.html",
     "2.4": "ch02.html",
-    "3.1": "ch02.html",
-    "4.1": "ch03.html",
-    "4.2": "ch03.html",
-    "4.3": "ch03.html",
-    "6.1": "ch05.html",
-    "6.2": "ch05.html",
-    "16.1": "ch15.html",
-    "20.1": "ch19.html"
+    "2.5": "ch02.html",
+    "3.1": "ch03.html",
+    "3.2": "ch03.html",
+    "3.3": "ch03.html",
+    "5.1": "ch05.html",
+    "5.2": "ch05.html",
+    "15.1": "ch15.html",
+    "19.1": "ch19.html"
   },
   "A2_formulas_defined": [],
   "A2_formula_refs": {},
@@ -984,7 +984,6 @@
       "ch01.html"
     ],
     "10.1": [
-      "ch09.html",
       "ch10.html"
     ],
     "10.2": [
@@ -1062,8 +1061,8 @@
       "ch12.html"
     ],
     "13.1": [
-      "ch12.html",
-      "ch13.html"
+      "ch13.html",
+      "ch19.html"
     ],
     "13.2": [
       "ch13.html",
@@ -1077,7 +1076,6 @@
       "ch13.html"
     ],
     "13.5": [
-      "ch12.html",
       "ch13.html"
     ],
     "13.6": [
@@ -1090,9 +1088,7 @@
       "ch13.html"
     ],
     "14.1": [
-      "ch13.html",
-      "ch14.html",
-      "ch19.html"
+      "ch14.html"
     ],
     "14.10": [
       "ch14.html"
@@ -1123,7 +1119,6 @@
       "ch14.html"
     ],
     "15.1": [
-      "ch14.html",
       "ch15.html"
     ],
     "15.2": [
@@ -1133,7 +1128,6 @@
       "ch15.html"
     ],
     "15.4": [
-      "ch14.html",
       "ch15.html"
     ],
     "15.5": [
@@ -1153,7 +1147,6 @@
       "ch15.html"
     ],
     "16.1": [
-      "ch15.html",
       "ch16.html"
     ],
     "16.10": [
@@ -1186,7 +1179,6 @@
       "ch16.html"
     ],
     "17.1": [
-      "ch16.html",
       "ch17.html"
     ],
     "17.10": [
@@ -1214,7 +1206,6 @@
       "ch17.html"
     ],
     "17.4": [
-      "ch16.html",
       "ch17.html"
     ],
     "17.5": [
@@ -1233,15 +1224,12 @@
       "ch17.html"
     ],
     "18.1": [
-      "ch17.html",
       "ch18.html"
     ],
     "18.2": [
-      "ch17.html",
       "ch18.html"
     ],
     "18.3": [
-      "ch17.html",
       "ch18.html"
     ],
     "18.4": [
@@ -1263,7 +1251,6 @@
       "ch18.html"
     ],
     "19.1": [
-      "ch18.html",
       "ch19.html"
     ],
     "19.2": [
@@ -1279,7 +1266,6 @@
       "ch02.html",
       "ch03.html",
       "ch10.html",
-      "ch18.html",
       "ch19.html"
     ],
     "19.5": [
@@ -1365,15 +1351,12 @@
       "ch02.html"
     ],
     "20.1": [
-      "ch19.html",
       "ch20.html"
     ],
     "20.2": [
-      "ch19.html",
       "ch20.html"
     ],
     "20.3": [
-      "ch19.html",
       "ch20.html"
     ],
     "20.4": [
@@ -1518,11 +1501,9 @@
       "ch02.html"
     ],
     "3.1": [
-      "ch02.html",
       "ch03.html"
     ],
     "3.2": [
-      "ch02.html",
       "ch03.html"
     ],
     "3.3": [
@@ -1552,17 +1533,14 @@
       "ch02.html"
     ],
     "4.1": [
-      "ch03.html",
       "ch04.html"
     ],
     "4.2": [
       "ch02.html",
-      "ch03.html",
       "ch04.html",
       "ch19.html"
     ],
     "4.3": [
-      "ch03.html",
       "ch04.html",
       "ch18.html"
     ],
@@ -1590,14 +1568,15 @@
       "ch04.html"
     ],
     "5.1": [
-      "ch04.html",
       "ch05.html"
     ],
     "5.10": [
       "ch05.html"
     ],
     "5.2": [
-      "ch05.html"
+      "ch05.html",
+      "ch14.html",
+      "ch19.html"
     ],
     "5.3": [
       "ch05.html"
@@ -1622,20 +1601,16 @@
       "ch05.html"
     ],
     "6.1": [
-      "ch05.html",
       "ch06.html"
     ],
     "6.10": [
       "ch06.html"
     ],
     "6.2": [
-      "ch05.html",
       "ch06.html",
-      "ch14.html",
       "ch19.html"
     ],
     "6.3": [
-      "ch05.html",
       "ch06.html"
     ],
     "6.4": [
@@ -1658,8 +1633,8 @@
       "ch06.html"
     ],
     "7.1": [
-      "ch06.html",
-      "ch07.html"
+      "ch07.html",
+      "ch14.html"
     ],
     "7.2": [
       "ch07.html"
@@ -1687,9 +1662,7 @@
       "ch07.html"
     ],
     "8.1": [
-      "ch07.html",
-      "ch08.html",
-      "ch14.html"
+      "ch08.html"
     ],
     "8.2": [
       "ch08.html"
