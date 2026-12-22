@@ -9,14 +9,14 @@ FRONT = [
     ('前言\u3000从“诠释历史”到“诊断诠释”', 'front_preface.html', 'preface'),
     ('十分钟读懂本书', 'front_quickstart.html', 'quickstart'),
     ('阅读合约\u3000本书向你承诺什么，又不承诺什么', 'front_theorymap.html', 'contract'),
-    ('读者指南\u3000按角色选择阅读路径', 'front_roadmap.html', 'roadmap'),
+    ('读者指南\u3000一个框架，三种进入方式', 'front_roadmap.html', 'roadmap'),
     ('术语、记号与断言分级速查', 'front_terms.html', 'terms'),
 ]
 
 BACK = [
     ('术语表', 'back_glossary.html', 'apxg'),
     ('结语\u3000把尺子交回去', 'back_epilogue.html', 'apxe'),
-    ('本系列（九本书）', 'back_popular_guide.html', 'popguide'),
+    ('本系列', 'back_popular_guide.html', 'popguide'),
     ('参考文献', 'back_references.html', 'apxr'),
     ('附录 B\u3000数据与复现', 'appendix_b.html', 'apxB'),
     ('附录 D\u3000可证伪登记簿', 'appendix_d.html', 'apxD'),
